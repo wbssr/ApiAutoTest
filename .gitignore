@@ -1,0 +1,12 @@
+# pytest 缓存目录
+.pytest_cache/
+
+# Python 编译缓存
+__pycache__/
+*.pyc
+
+# 测试报告
+*.html
+
+# 本地配置文件（不提交）
+config.ini
